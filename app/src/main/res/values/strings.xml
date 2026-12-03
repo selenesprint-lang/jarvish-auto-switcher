@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ML AutoSwitch</string>
+    <string name="accessibility_service_label">ML AutoSwitch Monitor</string>
+    <string name="accessibility_service_description">Memantau layar com.mobile.legends untuk mendeteksi simbol centang konfirmasi, melakukan klik otomatis, menunggu 1500 ms, lalu menjalankan urutan klik switch APK selanjutnya.</string>
+    <string name="permission_guide_steps">1. Tekan "Buka Pengaturan Accessibility Service", cari "ML AutoSwitch Monitor" di menu Aplikasi Terinstal, lalu aktifkan.\n\n2. Khusus Android 13/14+ (jika opsi abu-abu): buka Pengaturan Aplikasi &gt; Info Aplikasi ML AutoSwitch &gt; ikon tiga titik kanan atas &gt; pilih "Izinkan setelan terbatas" (Allow restricted settings).\n\n3. Tekan "Buka Izin Display Over Other Apps" dan aktifkan izin tampil di atas aplikasi lain agar kontrol Start/Stop melayang dapat tampil di atas game.\n\n4. Gunakan tombol "Pilih File .APK dari Penyimpanan HP" atau "Pilih Aplikasi Terinstal di HP" untuk menambahkan APK tujuan switch.\n\n5. Kembali ke aplikasi ini, lalu tekan tombol Start Pemantauan.</string>
+</resources>
